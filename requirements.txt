@@ -1,0 +1,7 @@
+ipykernel
+matplotlib
+pandas
+pillow
+torch
+torchvision
+gradio
