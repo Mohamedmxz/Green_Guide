@@ -44,6 +44,7 @@ def predict(photo):
         "confidence": confidence,
         "sure": sure,
         "recyclable": config.recyclable_label(best),
+        "bin": config.CATEGORY_INFO[best]["bin"],
         "tip": config.CATEGORY_INFO[best]["tip"],
         "top3": {categories[i]: float(scores[i]) for i in top},
         "message": None if sure else "Not sure, try another photo.",
@@ -56,6 +57,7 @@ if __name__ == "__main__":
     result = predict(sys.argv[1])
     if result["sure"]:
         print(f"{result['category'].upper()} ({result['confidence']:.0%} sure)")
+        print("Bin:", result["bin"])
         print(result["recyclable"])
         print("Tip:", result["tip"])
     else:

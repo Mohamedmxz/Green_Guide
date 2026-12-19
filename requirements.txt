@@ -2,6 +2,7 @@ ipykernel
 matplotlib
 pandas
 pillow
+pillow-heif
 torch
 torchvision
 gradio

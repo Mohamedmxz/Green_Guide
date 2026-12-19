@@ -8,12 +8,12 @@ MODELS_DIR = ROOT / "models"
 
 # Change the tips freely. The six names must match the folder names.
 CATEGORY_INFO = {
-    "cardboard": {"recyclable": True,  "tip": "Flatten it. Only if clean and dry."},
-    "paper":     {"recyclable": True,  "tip": "Only if clean and dry."},
-    "metal":     {"recyclable": True,  "tip": "Empty and rinse cans and tins."},
-    "plastic":   {"recyclable": True,  "tip": "Empty and rinse it first."},
-    "glass":     {"recyclable": True,  "tip": "Rinse it and handle with care."},
-    "trash":     {"recyclable": False, "tip": "Put it in general waste."},
+    "cardboard": {"recyclable": True,  "bin": "Paper bin",   "tip": "Flatten it. Only if clean and dry."},
+    "paper":     {"recyclable": True,  "bin": "Paper bin",   "tip": "Only if clean and dry."},
+    "metal":     {"recyclable": True,  "bin": "Cans bin",    "tip": "Empty and rinse cans."},
+    "plastic":   {"recyclable": True,  "bin": "Plastic bin", "tip": "Empty and rinse it first."},
+    "glass":     {"recyclable": True,  "bin": "Normal bin",  "tip": "No glass bin on campus. Wrap broken glass safely."},
+    "trash":     {"recyclable": False, "bin": "Normal bin",  "tip": "Put it in general waste."},
 }
 CATEGORIES = list(CATEGORY_INFO)
 

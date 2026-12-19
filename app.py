@@ -10,7 +10,7 @@ def classify(photo):
     result = predict(photo)
     if result["sure"]:
         text = (f"## {result['category'].title()} ({result['confidence']:.0%} sure)\n"
-                f"**{result['recyclable']}**\n\n{result['tip']}")
+                f"**Put it in: {result['bin']}**\n\n{result['recyclable']}. {result['tip']}")
     else:
         text = (f"## Not sure\nTry another photo with one item filling the frame.\n\n"
                 f"Best guess: {result['category']} ({result['confidence']:.0%})")
@@ -27,4 +27,4 @@ demo = gr.Interface(
 )
 
 if __name__ == "__main__":
-    demo.launch(share=True)
+    demo.launch()
